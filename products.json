@@ -1,0 +1,80 @@
+[
+  {
+    "category": "iPhone 17",
+    "model": "iPhone 17",
+    "storage": "256GB",
+    "price": "AED 2,993.09 - 3,342.43",
+    "link": "https://emiratephones.com/product/iphone-17/"
+  },
+  {
+    "category": "iPhone 17 Air",
+    "model": "iPhone 17 Air",
+    "storage": "256GB | 512GB | 1000GB",
+    "price": "AED 3,048.59 - 5,251.68",
+    "link": "https://emiratephones.com/product/iphone-17-air/"
+  },
+  {
+    "category": "iPhone 17 Pro",
+    "model": "iPhone 17 Pro",
+    "storage": "256GB | 512GB | 1000GB",
+    "price": "AED 3,966.30 - 6,078.82",
+    "link": "https://emiratephones.com/product/iphone-17-pro/"
+  },
+    {
+    "category": "iPhone 17 Pro Max",
+    "model": "iPhone 17 Pro Max",
+    "storage": "256GB | 512GB | 1000GB | 2000GB",
+    "price": "AED 4,333.55 - 8,520.20",
+    "link": "https://emiratephones.com/product/iphone-17-pro-max/"
+  }
+,
+      {
+    "category": "iPhone 16",
+    "model": "iPhone 16",
+    "storage": "128GB",
+    "price": "AED 2,567.08",
+    "link": "https://emiratephones.com/product/iphone-16/"
+  },
+      {
+    "category": "iPhone 16e",
+    "model": "iPhone 16e",
+    "storage": "128GB | 512GB",
+    "price": "AED 1,946.42 - 2,805.79",
+    "link": "https://emiratephones.com/product/iphone-16e/"
+  },
+      {
+    "category": "iPhone 16 Plus",
+    "model": "iPhone 16 Plus",
+    "storage": "128GB",
+    "price": "AED 2,853.53",
+    "link": "https://emiratephones.com/product/iphone-16-plus/"
+  },
+      {
+    "category": "iPhone 16 Pro",
+    "model": "iPhone 16 Pro",
+    "storage": "128GB | 256GB | 512GB | 1000GB",
+    "price": "AED 3,841.43 - 5,442.64",
+    "link": "https://emiratephones.com/product/iphone-16-pro/"
+  },
+      {
+    "category": "iPhone 16 Pro Max",
+    "model": "iPhone 16 Pro Max",
+    "storage": "256GB | 512GB | 1000GB",
+    "price": "AED 4,469.43 - 5,938.43",
+    "link": "https://emiratephones.com/product/iphone-16-pro-max/"
+  },
+      {
+    "category": "iPhone 15",
+    "model": "iPhone 15",
+    "storage": "128GB",
+    "price": "AED 2,166.78",
+    "link": "https://emiratephones.com/product/iphone-15/"
+  },
+      {
+    "category": "iPhone 15 Plus",
+    "model": "iPhone 15 Plus",
+    "storage": "128GB",
+    "price": "AED 2,530.35",
+    "link": "https://emiratephones.com/product/iphone-15-plus/"
+  }
+]
